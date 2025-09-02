@@ -1,2 +1,53 @@
-.vscode
-*__pycache__
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache and bytecode
+*__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Package management
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Claude Code settings
+.claude/
+
+# Logs and temporary files
+logs/*.log
+*.log
+.DS_Store
+Thumbs.db
+
+# Model downloads and cache (for NLP libraries)
+*.model
+*.bin
+models/
+.polyglot_data/
+
+# Jupyter Notebook
+.ipynb_checkpoints
